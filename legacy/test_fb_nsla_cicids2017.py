@@ -13,6 +13,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "code"))
 from fb_nsla_real import FBNSLA, resolve_data_file, sigmoid, binary_pr_auc, compute_cf
 
 

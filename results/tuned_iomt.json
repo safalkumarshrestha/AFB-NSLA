@@ -1,0 +1,133 @@
+{
+ "frozen": {
+  "lr": 0.001,
+  "calib": null,
+  "pos_cap": 1.0
+ },
+ "ft": {
+  "lr": 0.001,
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 1.0
+ },
+ "ewc": {
+  "lam": 100.0,
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 5.0
+ },
+ "lwf": {
+  "lam": 1.0,
+  "calib": [
+   "set",
+   0.03
+  ],
+  "pos_cap": 1.0
+ },
+ "gpm": {
+  "thr": 0.9,
+  "calib": null,
+  "pos_cap": 5.0
+ },
+ "gpmr": {
+  "thr": 0.95,
+  "calib": null,
+  "pos_cap": 1.0
+ },
+ "er": {
+  "beta": 2.0,
+  "calib": null,
+  "pos_cap": 5.0
+ },
+ "derpp": {
+  "ab": [
+   0.5,
+   1.0
+  ],
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 5.0
+ },
+ "joint": {
+  "lr": 0.005,
+  "calib": [
+   "set",
+   0.03
+  ],
+  "pos_cap": 1.0
+ },
+ "afb": {
+  "core": null,
+  "limit": 0.01,
+  "pos_cap": 1.0
+ },
+ "irf": {
+  "shape": [
+   6,
+   0.5
+  ],
+  "calib": [
+   "limit",
+   0.01
+  ],
+  "pos_cap": 1.0
+ },
+ "tally": {
+  "shape": [
+   3,
+   0.25
+  ],
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 5.0
+ },
+ "shared": {
+  "shape": [
+   3,
+   0.5
+  ],
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 1.0
+ },
+ "hgb": {
+  "tree": [
+   0.1,
+   15
+  ],
+  "calib": null,
+  "pos_cap": 1.0
+ },
+ "hgb_joint": {
+  "tree": [
+   0.1,
+   31
+  ],
+  "calib": [
+   "set",
+   0.03
+  ],
+  "pos_cap": 1.0
+ },
+ "hgb_spec": {
+  "tree": [
+   0.2,
+   31
+  ],
+  "calib": [
+   "limit",
+   0.01
+  ],
+  "pos_cap": 5.0
+ }
+}

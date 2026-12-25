@@ -7,3 +7,6 @@ __pycache__/
 *.synctex.gz
 data/
 .DS_Store
+.pytest_cache/
+*.bbl
+*.blg

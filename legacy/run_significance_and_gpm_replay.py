@@ -1,5 +1,5 @@
 """
-Q1 Statistical Significance & SOUL-Base (GPM + Replay B=200) Head-to-Head Benchmark
+Original-protocol GPM+Replay ("SOUL-Base") benchmark and 5-seed paired t-tests
 1. Evaluates SOUL-Base (GPM orthogonal projection + B=200 replay) on NSL-KDD, UNSW-NB15, and CIC-IDS2017.
 2. Runs 5-seed paired comparison (AFB-NSLA vs. DER++) on NSL-KDD and UNSW-NB15 with paired t-test p-values.
 """
@@ -9,6 +9,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "code"))
 from fb_nsla_real import FBNSLA, load_nsl_kdd, load_unsw_nb15, sigmoid, binary_pr_auc, compute_cf
 from test_fb_nsla_cicids2017 import load_cicids2017_4day
 from run_paper_experiments import CLBaselineMLP, compute_soc_metrics

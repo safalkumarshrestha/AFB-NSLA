@@ -9,6 +9,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "code"))
 from fb_nsla_real import FBNSLA, load_nsl_kdd, load_unsw_nb15, binary_pr_auc, compute_cf
 from test_fb_nsla_cicids2017 import load_cicids2017_4day
 

@@ -1,0 +1,32 @@
+\definecolor{believed}{HTML}{F47230}
+\definecolor{truth}{HTML}{257DE0}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=5 by 1,horizontal sep=3.5mm,yticklabels at=edge left}, width=0.245\linewidth, height=43mm,
+  xmin=-0.15, xmax=2.15, ymin=40, ymax=100, xtick={0,1,2}, xticklabels={0,5,20}, axis lines=left, axis line style={black!45,-},
+  ymajorgrids, major grid style={black!10}, tick style={draw=none}, tick label style={font=\scriptsize},
+  every axis label/.append style={font=\scriptsize}, title style={font=\scriptsize,yshift=-1.5mm},
+  legend style={draw=none,fill=none,font=\scriptsize,legend columns=3,/tikz/every even column/.append style={column sep=3mm}}]
+\nextgroupplot[title={ER},ylabel={Recall on older families (\%)},legend to name=beliefs]
+\addplot[believed,dashed,mark=square*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,97.27) (1,97.05) (2,96.06)};
+\addlegendentry{what the detector reports}
+\addplot[truth,mark=*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,86.24) (1,74.97) (2,67.51)};
+\addlegendentry{truth}
+\addlegendimage{black!55,densely dotted,mark=triangle*,line width=1pt,mark size=1.6pt,mark options={solid}}
+\addlegendentry{95\% lower bound (ours only)}
+\nextgroupplot[title={DER++}]
+\addplot[believed,dashed,mark=square*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,95.31) (1,95.23) (2,94.79)};
+\addplot[truth,mark=*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,88.18) (1,82.34) (2,78.16)};
+\nextgroupplot[title={Replay+EWC},xlabel={Old attacks labelled benign (\% of benign flows)}]
+\addplot[believed,dashed,mark=square*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,96.62) (1,96.26) (2,94.89)};
+\addplot[truth,mark=*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,89.56) (1,83.66) (2,76.22)};
+\nextgroupplot[title={Incremental forest}]
+\addplot[believed,dashed,mark=square*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,95.75) (1,92.20) (2,91.11)};
+\addplot[truth,mark=*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,87.88) (1,69.89) (2,57.13)};
+\nextgroupplot[title={Tally forest (ours)}]
+\addplot[believed,dashed,mark=square*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,91.68) (1,90.42) (2,88.45)};
+\addplot[truth,mark=*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,87.46) (1,86.36) (2,84.36)};
+\addplot[black!55,densely dotted,mark=triangle*,line width=1pt,mark size=1.6pt,mark options={solid}] coordinates {(0,85.03) (1,83.80) (2,81.18)};
+\end{groupplot}
+\end{tikzpicture}
+
+\pgfplotslegendfromname{beliefs}

@@ -1,5 +1,5 @@
 """
-Q1 Reviewer-Proofing Experiments:
+Parameter-matched baselines, precision and reversed task order (original protocol):
 1. Parameter-Matched Baselines (DER++ and SOUL-Base with hid_dim matched to AFB-NSLA ~5.3k-6.5k params)
 2. Reversed Task-Order Permutation Check on NSL-KDD (U2R -> R2L -> Probe -> DoS)
 3. Exact Precision & Operating-Point Comparison (AFB-NSLA vs. DER++)
@@ -10,9 +10,10 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "code"))
 from fb_nsla_real import FBNSLA, load_nsl_kdd, load_unsw_nb15, binary_pr_auc, compute_cf
 from run_paper_experiments import CLBaselineMLP, compute_soc_metrics
-from run_q1_significance_and_soul import SOULBaseMLP
+from run_significance_and_gpm_replay import SOULBaseMLP
 
 
 def eval_model(model, tasks, is_nsla=False):

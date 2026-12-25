@@ -1,0 +1,54 @@
+{
+ "nsl": {
+  "share": 0.5,
+  "calib": null,
+  "pos_cap": 5.0
+ },
+ "unsw": {
+  "share": 0.1,
+  "calib": null,
+  "pos_cap": 5.0
+ },
+ "cic": {
+  "share": 0.3,
+  "calib": [
+   "limit",
+   0.01
+  ],
+  "pos_cap": 5.0
+ },
+ "ton": {
+  "share": 0.7,
+  "calib": [
+   "set",
+   0.03
+  ],
+  "pos_cap": 1.0
+ },
+ "cic18": {
+  "share": 0.3,
+  "calib": null,
+  "pos_cap": 5.0
+ },
+ "iot": {
+  "share": 0.1,
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 5.0
+ },
+ "iomt": {
+  "share": 0.3,
+  "calib": [
+   "set",
+   0.01
+  ],
+  "pos_cap": 1.0
+ },
+ "genis": {
+  "share": 0.5,
+  "calib": null,
+  "pos_cap": 1.0
+ }
+}

@@ -1,0 +1,30 @@
+% Packages, colours and metadata shared by both versions.
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{mathptmx}
+\else
+  \usepackage{unicode-math}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmathfont{texgyretermes-math.otf}
+\fi
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.17}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{hyperref}
+\definecolor{primary}{RGB}{29,78,216}
+\definecolor{slatebg}{RGB}{243,244,246}
+\hypersetup{colorlinks=true,linkcolor=primary,citecolor=primary,urlcolor=primary}
+\newtheorem{proposition}{Proposition}
+\input{tables/numbers}
+\makeatletter % \midrule must directly follow the previous row, which \input would prevent
+\newcommand{\tableinput}[1]{\@@input tables/#1 }
+\makeatother
+\newcommand{\papertitle}{Tally Forests: Continual Intrusion Detection That Audits Its Own Forgetting}
